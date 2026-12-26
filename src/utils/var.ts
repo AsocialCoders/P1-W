@@ -1,6 +1,6 @@
-export const PAGE_NAME: string = import.meta.env.VITE_PAGE_NAME
-export const EMAIL: string = import.meta.env.VITE_EMAIL
-export const API_DOMAIN: string = import.meta.env.VITE_API_DOMAIN
-export const CORP_REPOSITORY: string = import.meta.env.VITE_CORP_REPOSITORY
-export const GITHUB_LINK: string = import.meta.env.VITE_GITHUB_LINK
-export const RELEASES_LINK: string = import.meta.env.VITE_RELEASES_LINK
+export const PAGE_NAME: string = import.meta.env.VITE_PAGE_NAME ?? "AMARIKUY"
+export const EMAIL: string = import.meta.env.VITE_EMAIL ?? "contact@amarikuy.com"
+export const API_DOMAIN: string = import.meta.env.VITE_API_DOMAIN ?? "api.amarikuy.com"
+export const CORP_REPOSITORY: string = import.meta.env.VITE_CORP_REPOSITORY ?? "Asocial Coders"
+export const GITHUB_LINK: string = import.meta.env.VITE_GITHUB_LINK ?? "https://github.com/AsocialCoders/P1-W"
+export const RELEASES_LINK: string = import.meta.env.VITE_RELEASES_LINK ?? "https://github.com/AsocialCoders/P1-W/releases"
