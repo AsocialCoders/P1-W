@@ -1,0 +1,30 @@
+import { Outlet, createRootRoute } from '@tanstack/react-router'
+//import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
+//import { TanStackDevtools } from '@tanstack/react-devtools'
+import LanguageProvider from '#/components/language/provider'
+import ThemeProvider from '#/components/theme/provider'
+
+export const Route = createRootRoute({
+  component: RootComponent,
+})
+
+function RootComponent() {
+  return (
+    <LanguageProvider>
+			<ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
+				<Outlet />
+				{/* <TanStackDevtools
+					config={{
+						position: 'bottom-right',
+					}}
+					plugins={[
+						{
+							name: 'TanStack Router',
+							render: <TanStackRouterDevtoolsPanel />,
+						},
+					]}
+					/> */}
+			</ThemeProvider>
+    </LanguageProvider>
+  )
+}
