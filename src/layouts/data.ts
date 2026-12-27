@@ -21,24 +21,17 @@ export function getNavItems(lang: string): NavbarData[] {
 			icon: PackageIcon,
 			sub: [
 				{
-					title: "Amarikuy",
-					description: getMsg("p1-description", lang),
-					sub: [
-						{
-							title: getMsg("for-professors", lang),
-							link: "/products/amarikuy/professors"
-						},
-						{
-							title: getMsg("for-students", lang),
-							link: "/products/amarikuy/students"
-						}
-
-					]
+					title: getMsg("for-professors", lang),
+					link: "/products/professors"
+				},
+				{
+					title: getMsg("for-students", lang),
+					link: "/products/students"
 				}
 			]
 		},
 		{
-			title: "pricing",
+			title: getMsg("pricing", lang),
 			link: "/pricing",
 			icon: ShoppingCartIcon
 		}

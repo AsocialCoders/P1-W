@@ -14,7 +14,6 @@ import {Accordion, AccordionContent, AccordionItem, AccordionTrigger} from "#/co
 import {CommonFeatures, formattedPlans} from "./data"
 import {useEffect, useState} from "react"
 import {useMobile} from "#/utils/fn"
-import {RELEASES_LINK} from "#/utils/var"
 
 const PricingWindow = () => {
 	const plans: Plan[] = useLoaderData({from : "/pricing/"})
@@ -82,11 +81,9 @@ const PricingWindow = () => {
 					</Carousel>
 				</div>
 				
-				<Button className="justify-self-center">
-					<a className="flex items-center gap-x-2" href={RELEASES_LINK} target="_blank" rel="noopener noreferrer">
-						<DownloadIcon />
-						{getMsg("go-to-downloads", lang)}
-					</a>
+				<Button className="justify-self-center" onClick={() => navigate({ to: "/downloads/professor" })}>
+					<DownloadIcon />
+					{getMsg("go-to-downloads", lang)}
 				</Button>
 				<Label className="justify-self-center"><BadgeInfoIcon /> {getMsg("pay-from-app", lang)}</Label>
 				

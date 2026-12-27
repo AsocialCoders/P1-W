@@ -15,7 +15,7 @@ const Footer = ({ lang, theme }: CommonLayoutComponentsProps) => {
 			
 			<div className="flex justify-center">
 			<Button variant="link">
-				<a href={GITHUB_LINK}>
+				<a href={GITHUB_LINK} target="_blank" rel="noopener noreferrer">
 					<GithubIcon />
 				</a>
 			</Button>

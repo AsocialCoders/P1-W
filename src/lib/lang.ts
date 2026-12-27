@@ -1,7 +1,9 @@
 import es from "./lang/es.json"
 import en from "./lang/en.json"
+import ru from "./lang/ru.json"
+import zh from "./lang/zh.json"
 
-const translations: Record<string, Record<string, string>> = { es, en }
+const translations: Record<string, Record<string, string>> = { es, en, ru, zh }
 
 export type Value = { value: string, label: string }
 
@@ -17,5 +19,13 @@ export const LangyData: Value[] = [
 	{
 		value: "es",
 		label: "Español"
+	},
+	{
+		value: "ru",
+		label: "Русский"
+	},
+	{
+		value: "zh",
+		label: "中文"
 	}
 ] 

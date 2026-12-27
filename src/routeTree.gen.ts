@@ -11,8 +11,10 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as PricingIndexRouteImport } from './routes/pricing/index'
-import { Route as ProductsAmarikuyStudentsIndexRouteImport } from './routes/products/amarikuy/students/index'
-import { Route as ProductsAmarikuyProfessorsIndexRouteImport } from './routes/products/amarikuy/professors/index'
+import { Route as ProductsStudentsIndexRouteImport } from './routes/products/students/index'
+import { Route as ProductsProfessorsIndexRouteImport } from './routes/products/professors/index'
+import { Route as DownloadsStudentIndexRouteImport } from './routes/downloads/student/index'
+import { Route as DownloadsProfessorIndexRouteImport } from './routes/downloads/professor/index'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -24,64 +26,86 @@ const PricingIndexRoute = PricingIndexRouteImport.update({
   path: '/pricing/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ProductsAmarikuyStudentsIndexRoute =
-  ProductsAmarikuyStudentsIndexRouteImport.update({
-    id: '/products/amarikuy/students/',
-    path: '/products/amarikuy/students/',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ProductsAmarikuyProfessorsIndexRoute =
-  ProductsAmarikuyProfessorsIndexRouteImport.update({
-    id: '/products/amarikuy/professors/',
-    path: '/products/amarikuy/professors/',
-    getParentRoute: () => rootRouteImport,
-  } as any)
+const ProductsStudentsIndexRoute = ProductsStudentsIndexRouteImport.update({
+  id: '/products/students/',
+  path: '/products/students/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsProfessorsIndexRoute = ProductsProfessorsIndexRouteImport.update({
+  id: '/products/professors/',
+  path: '/products/professors/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DownloadsStudentIndexRoute = DownloadsStudentIndexRouteImport.update({
+  id: '/downloads/student/',
+  path: '/downloads/student/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DownloadsProfessorIndexRoute = DownloadsProfessorIndexRouteImport.update({
+  id: '/downloads/professor/',
+  path: '/downloads/professor/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/pricing/': typeof PricingIndexRoute
-  '/products/amarikuy/professors/': typeof ProductsAmarikuyProfessorsIndexRoute
-  '/products/amarikuy/students/': typeof ProductsAmarikuyStudentsIndexRoute
+  '/downloads/professor/': typeof DownloadsProfessorIndexRoute
+  '/downloads/student/': typeof DownloadsStudentIndexRoute
+  '/products/professors/': typeof ProductsProfessorsIndexRoute
+  '/products/students/': typeof ProductsStudentsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/pricing': typeof PricingIndexRoute
-  '/products/amarikuy/professors': typeof ProductsAmarikuyProfessorsIndexRoute
-  '/products/amarikuy/students': typeof ProductsAmarikuyStudentsIndexRoute
+  '/downloads/professor': typeof DownloadsProfessorIndexRoute
+  '/downloads/student': typeof DownloadsStudentIndexRoute
+  '/products/professors': typeof ProductsProfessorsIndexRoute
+  '/products/students': typeof ProductsStudentsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/pricing/': typeof PricingIndexRoute
-  '/products/amarikuy/professors/': typeof ProductsAmarikuyProfessorsIndexRoute
-  '/products/amarikuy/students/': typeof ProductsAmarikuyStudentsIndexRoute
+  '/downloads/professor/': typeof DownloadsProfessorIndexRoute
+  '/downloads/student/': typeof DownloadsStudentIndexRoute
+  '/products/professors/': typeof ProductsProfessorsIndexRoute
+  '/products/students/': typeof ProductsStudentsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/pricing/'
-    | '/products/amarikuy/professors/'
-    | '/products/amarikuy/students/'
+    | '/downloads/professor/'
+    | '/downloads/student/'
+    | '/products/professors/'
+    | '/products/students/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/pricing'
-    | '/products/amarikuy/professors'
-    | '/products/amarikuy/students'
+    | '/downloads/professor'
+    | '/downloads/student'
+    | '/products/professors'
+    | '/products/students'
   id:
     | '__root__'
     | '/'
     | '/pricing/'
-    | '/products/amarikuy/professors/'
-    | '/products/amarikuy/students/'
+    | '/downloads/professor/'
+    | '/downloads/student/'
+    | '/products/professors/'
+    | '/products/students/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   PricingIndexRoute: typeof PricingIndexRoute
-  ProductsAmarikuyProfessorsIndexRoute: typeof ProductsAmarikuyProfessorsIndexRoute
-  ProductsAmarikuyStudentsIndexRoute: typeof ProductsAmarikuyStudentsIndexRoute
+  DownloadsProfessorIndexRoute: typeof DownloadsProfessorIndexRoute
+  DownloadsStudentIndexRoute: typeof DownloadsStudentIndexRoute
+  ProductsProfessorsIndexRoute: typeof ProductsProfessorsIndexRoute
+  ProductsStudentsIndexRoute: typeof ProductsStudentsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -100,18 +124,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PricingIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/products/amarikuy/students/': {
-      id: '/products/amarikuy/students/'
-      path: '/products/amarikuy/students'
-      fullPath: '/products/amarikuy/students/'
-      preLoaderRoute: typeof ProductsAmarikuyStudentsIndexRouteImport
+    '/products/students/': {
+      id: '/products/students/'
+      path: '/products/students'
+      fullPath: '/products/students/'
+      preLoaderRoute: typeof ProductsStudentsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/products/amarikuy/professors/': {
-      id: '/products/amarikuy/professors/'
-      path: '/products/amarikuy/professors'
-      fullPath: '/products/amarikuy/professors/'
-      preLoaderRoute: typeof ProductsAmarikuyProfessorsIndexRouteImport
+    '/products/professors/': {
+      id: '/products/professors/'
+      path: '/products/professors'
+      fullPath: '/products/professors/'
+      preLoaderRoute: typeof ProductsProfessorsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/downloads/student/': {
+      id: '/downloads/student/'
+      path: '/downloads/student'
+      fullPath: '/downloads/student/'
+      preLoaderRoute: typeof DownloadsStudentIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/downloads/professor/': {
+      id: '/downloads/professor/'
+      path: '/downloads/professor'
+      fullPath: '/downloads/professor/'
+      preLoaderRoute: typeof DownloadsProfessorIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -120,8 +158,10 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   PricingIndexRoute: PricingIndexRoute,
-  ProductsAmarikuyProfessorsIndexRoute: ProductsAmarikuyProfessorsIndexRoute,
-  ProductsAmarikuyStudentsIndexRoute: ProductsAmarikuyStudentsIndexRoute,
+  DownloadsProfessorIndexRoute: DownloadsProfessorIndexRoute,
+  DownloadsStudentIndexRoute: DownloadsStudentIndexRoute,
+  ProductsProfessorsIndexRoute: ProductsProfessorsIndexRoute,
+  ProductsStudentsIndexRoute: ProductsStudentsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

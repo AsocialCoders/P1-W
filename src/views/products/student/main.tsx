@@ -12,12 +12,14 @@ import {useState} from "react"
 import MiniDialog from "#/components/dialog/mini"
 import {Separator} from "#/components/ui/separator"
 import {useTheme} from "#/components/theme/hook"
-import {PAGE_NAME, RELEASES_LINK} from "#/utils/var"
+import {PAGE_NAME} from "#/utils/var"
+import {useNavigate} from "@tanstack/react-router"
 
 const AmarikuyStudentWindow = () => {
 	const {lang} = useLanguage()
 	const {theme} = useTheme()
 	const studentsFAQ = StudentFAQ(lang)
+	const navigate = useNavigate()
 	const [openDescription, setOpenDescription] = useState<boolean>(false)
 
 	return (
@@ -95,11 +97,9 @@ const AmarikuyStudentWindow = () => {
 			<div className="flex justify-center my-4">
 				<Card className="inset-shadow-sm w-50">
 					<CardContent className="flex justify-center">
-						<Button>
-							<a className="flex items-center gap-x-2" href={RELEASES_LINK} target="_blank" rel="noopener noreferrer">
-								<DownloadIcon />
-								{getMsg("download", lang)}
-							</a>
+						<Button onClick={() => navigate({ to: "/downloads/student" })}>
+							<DownloadIcon />
+							{getMsg("download", lang)}
 						</Button>
 					</CardContent>
 				</Card>
