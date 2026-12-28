@@ -11,7 +11,7 @@
 	"no-lang-found": "No languages found.",
 	"search-lang": "Search language...",
 	"about": "About",
-	"about-description": "Amarikuy is a system of two apps that work together. Professors create exams, the system grades them automatically, and the results appear on a dashboard. Students only need an exam ID and their email to take them. It helps discourage plagiarism without collecting sensitive personal data.",
+	"about-description": "Amarikuy is an online assessment system. Professors create the exams, and the system automatically grades students and displays the results on a dashboard. Students only need an exam ID and their email to take them. The system also avoids collecting sensitive student data.",
 	"the-two-apps": "The two apps",
 	"tta-professors": "Professors or evaluators",
 	"tta-professors-description": "Create exams, invite your students, and see their scores in one place. Results are shown in a dashboard that you can export as a PDF.",

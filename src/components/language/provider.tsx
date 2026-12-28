@@ -1,3 +1,4 @@
+import getUserLocale from "get-user-locale"
 import {createContext, useState} from "react"
 
 type Langy = {
@@ -8,7 +9,7 @@ type Langy = {
 export const LanguageContext = createContext<Langy>({} as Langy)
 
 export default function LanguageProvider({ children }: { children: React.ReactNode }) {
-	const [lang, setLang] = useState<string>(localStorage.getItem('lang') ?? "")
+	const [lang, setLang] = useState<string>(localStorage.getItem('lang') ?? getUserLocale().split('-')[0])
 
 	return (
 		<LanguageContext.Provider value={{ lang, setLang }}>

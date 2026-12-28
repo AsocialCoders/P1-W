@@ -11,7 +11,7 @@
 	"no-lang-found": "No se encontraron idiomas.",
 	"search-lang": "Buscar idioma...",
 	"about": "Acerca de",
-	"about-description": "Amarikuy es un sistema de dos aplicaciones que trabajan en conjunto. Los profesores crean los exámenes, el sistema los califica automáticamente y muestra los resultados en un panel. Los estudiantes solo necesitan un ID de examen y su correo para rendirlos. Ayuda a desalentar el plagio sin recopilar datos personales sensibles.",
+	"about-description": "Amarikuy es un sistema de evaluaciones virtuales. Los profesores crean los exámenes, y el sistema califica a los estudiantes automáticamente y muestra los resultados en un panel. Los estudiantes solo necesitan un ID de examen y su correo para rendirlos. Asimismo, el sistema evita recopilar datos sensibles de los estudiantes.",
 	"the-two-apps": "Las dos aplicaciones",
 	"tta-professors": "Profesores o evaluadores",
 	"tta-professors-description": "Crea exámenes, invita a tus estudiantes y revisa sus notas en un solo lugar. Los resultados se muestran en un panel que puedes exportar como PDF.",

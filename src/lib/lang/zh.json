@@ -11,7 +11,7 @@
 	"no-lang-found": "未找到语言。",
 	"search-lang": "搜索语言…",
 	"about": "关于",
-	"about-description": "Amarikuy 是由两款协同工作的应用组成的系统。教师创建考试，系统自动评分，并在仪表板中展示结果。学生只需考试 ID 和电子邮箱即可参加考试。它有助于遏制抄袭，且不收集敏感个人数据。",
+	"about-description": "Amarikuy 是一个在线考试系统。教师创建考试，系统自动为学生评分，并在仪表板中展示结果。学生只需考试 ID 和电子邮箱即可参加考试。此外，系统不会收集学生的敏感数据。",
 	"the-two-apps": "两款应用",
 	"tta-professors": "教师或考官",
 	"tta-professors-description": "在一处创建考试、邀请学生并查看成绩。结果显示在仪表板中，并可导出为 PDF。",
