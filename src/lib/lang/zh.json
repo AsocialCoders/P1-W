@@ -117,5 +117,6 @@
 	"downloaded-err": "下载失败",
 	"name": "名称",
 	"size": "大小",
-	"general-setting": "常规设置"
+	"general-setting": "常规设置",
+	"loading": "加载中"
 }

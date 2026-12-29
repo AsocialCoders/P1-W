@@ -124,5 +124,3 @@ export default function Room() {
     />
   )
 }
-
-useGLTF.preload("/models/procto.glb")

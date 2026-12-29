@@ -117,5 +117,6 @@
 	"downloaded-err": "Не удалось скачать",
 	"name": "Название",
 	"size": "Размер",
-	"general-setting": "Общие настройки"
+	"general-setting": "Общие настройки",
+	"loading": "Загрузка"
 }

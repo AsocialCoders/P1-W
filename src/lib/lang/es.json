@@ -117,5 +117,6 @@
 	"downloaded-err": "No se pudo descargar",
 	"name": "Nombre",
 	"size": "Tamaño",
-	"general-setting": "Configuración general"
+	"general-setting": "Configuración general",
+	"loading": "Cargando"
 }
